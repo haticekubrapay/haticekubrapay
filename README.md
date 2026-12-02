@@ -1,43 +1,56 @@
-### Hi there, I'm **Hatice Kübra Pay**! 👋
+# Hi, I'm Kübra Pay! 👋
 
-I'm a **Software Engineering Student** passionate about building efficient backend systems, understanding low-level computing principles, and designing clean architectures.
+I'm a final-year Software Engineering student at Yasar University, interested in Data Science, Artificial Intelligence, and Backend Development.
 
-🚀 I am a **continuous learner** who is eager to adapt to new technologies and challenges. Currently, I am looking for a **Summer 2026 Internship** (Mandatory) in **Izmir** or **Istanbul** where I can contribute and improve my skills further.
+I have hands-on experience in machine learning, REST API development, cloud deployment, and software architecture.
 
----
+I'm currently open to long-term internship opportunities in Izmir or remote positions.
 
-### 🛠️ Technical Toolkit
+## Technical Skills
 
-* **Languages:** Java, C++, C, SQL.
-* **Core Concepts:** OOP, Design Patterns, Data Structures & Algorithms, Operating Systems, Automata Theory.
-* **Tools & Environment:** Git/GitHub, IntelliJ IDEA, VS Code, Visual Paradigm (UML), Linux (Basic).
-* **Interests:** System Programming, Backend Development, Software Architecture.
+- **Languages:** Python, Java, SQL
+- **Data Science & AI:** pandas, NumPy, scikit-learn, KNIME, Machine Learning, MCP, LLM Tool Calling
+- **Backend:** FastAPI, Spring Boot, REST APIs
+- **Databases:** PostgreSQL, MySQL
+- **Cloud & Infrastructure:** AWS EC2, Microsoft Azure, NGINX, Linux
+- **Tools:** Git, GitHub, Jira, pytest, Postman, Jupyter Notebook
+- **AI Development Tools:** Codex, Claude Code
 
----
+## Featured Projects
 
-### 📂 Featured Projects
+### [AI Billing Assistant](https://github.com/haticekubrapay/ai-billing-assistant)
+An AI-powered billing assistant integrating Gemini, MCP, FastAPI, and PostgreSQL. Deployed on AWS EC2 with NGINX and HTTPS/TLS. Includes 33 passing automated tests.
 
-#### 🔹 [Smart File Sorter Automation](https://github.com/haticekubrapay/smart-file-sorter)
-> *Java, NIO, WatchService API*
-A background automation daemon that monitors file system events in real-time and organizes files automatically based on extensions.
+### Azure Cloud Application
+A cloud-based REST API deployed on Azure App Service with PostgreSQL, private networking, and SSH-based database access.
 
-#### 🔹 Intelligent Tea Maker (Simulation)
-> *Java, MVC Architecture, 5+ Design Patterns*
-A comprehensive simulation built on **MVC Architecture** to ensure strict separation of concerns. The project demonstrates advanced OOP principles by implementing **5 distinct Design Patterns**:
-* **Composite:** Managed hierarchical LED structures (`LedGroup`, `LedLeaf`) to treat individual and group components uniformly.
-* **State:** Handled complex machine lifecycles (Idle, Boiling, Done) using polymorphic state objects instead of conditionals.
-* **Observer:** Established event-driven communication for sensor monitoring (`ThresholdObserver`, `CupsObserver`).
-* **Strategy & Decorator:** Enabled dynamic brewing algorithms (`BoilWaterStrategy`) and runtime message enhancement (`HealthWarningDecorator`).
+### [Senior Project Management Platform](https://github.com/SE3318-Spring-2025-2026/senior-app-6)
+An academic project management platform developed within a 16-member Agile team using Spring Boot, MySQL, GitHub, and Jira.
 
-#### 🔹 E-Commerce Management System
-> *Java, MySQL, Group Project*
-A desktop application for inventory and order management, developed with a focus on database integration and agile teamwork.
+### Movie Recommendation System
+A personalized recommendation system using Collaborative Filtering and Singular Value Decomposition (SVD), developed during my internship.
 
----
+### [Playlist REST API](https://github.com/haticekubrapay/playlist-api)
+A REST API for playlist management developed using Python and FastAPI.
 
-### 📫 Let's Connect!
+### [Smart File Sorter](https://github.com/haticekubrapay/smart-file-sorter)
+A Java-based automation service for monitoring and organizing files in real time.
 
-* **LinkedIn:** www.linkedin.com/in/haticekubrapay
-* **Email:** htckbr326@gmail.com
+### Intelligent Tea Maker Simulation
+A modular Java simulation implementing MVC architecture, SOLID principles, and multiple design patterns.
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=haticekubrapay&show_icons=true&theme=minimal)
+### E-Commerce Management System
+A desktop-based inventory and order management system using Java and MySQL.
+
+## Experience
+
+**Software Engineering Intern — Semafor Teknoloji**  
+June – July 2026
+
+Worked on data preprocessing, machine learning, classification, clustering, association rule mining, and recommendation systems.
+
+## Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/haticekubrapay)
+- Email: htckbr326@gmail.com
+
